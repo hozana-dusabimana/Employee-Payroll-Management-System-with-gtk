@@ -1,0 +1,11 @@
+# Personal test data created while running the program in this folder
+/*.dat
+/payslip_*.txt
+/report_*.txt
+
+# Build outputs (the ready-to-run zip is in submission/)
+*.exe
+dist/
+
+# Course material
+Assignment 5 - C project - Employee.pdf

@@ -1,0 +1,31 @@
+==================================================
+  Kigali Smart Solutions Ltd
+  PAYSLIP - Pay month: 11-2026   (amounts in RWF)
+==================================================
+Employee ID    : EMP002
+Name           : Mugisha Eric
+National ID    : 1198880023456789
+Department     : IT
+Job title      : Software Developer
+Employment type: Permanent
+Bank account   : 100034567891
+Days worked: 20   Days absent: 2   Overtime: 12.0 h
+--------------------------------------------------
+EARNINGS
+  Basic salary                   650000.00
+  Housing allowance (15%)         97500.00
+  Transport allowance             50000.00
+  Medical allowance               30000.00
+  Performance bonus (5%)          32500.00
+  Overtime pay                    66477.27
+  GROSS SALARY                   926477.27
+--------------------------------------------------
+DEDUCTIONS
+  Income tax                     255943.18
+  Social security (3%)            19500.00
+  Absence deduction               59090.91
+  Loan repayment                  20000.00
+  TOTAL DEDUCTIONS               354534.09
+==================================================
+  NET SALARY                     571943.18
+==================================================

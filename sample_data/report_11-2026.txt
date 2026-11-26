@@ -1,0 +1,32 @@
+======================================================
+  Kigali Smart Solutions Ltd
+  PAYROLL SUMMARY REPORT - 11-2026   (amounts in RWF)
+======================================================
+
+1. EMPLOYEES
+   Total active employees : 5  (Active: 5, On Leave: 0)
+   Employees per department:
+      Finance      : 1
+      IT           : 1
+      Sales        : 1
+      Operations   : 1
+      HR           : 1
+
+2. PAYROLL TOTALS  (5 employee(s) paid)
+   Total gross salary     :      2333244.32
+   Total deductions       :       816810.23
+   Total net salary paid  :      1516434.09
+
+3. AMOUNTS TO REMIT
+   Total income tax       :       592914.77
+   Total social security  :        49350.00
+
+4. HIGHLIGHTS
+   Highest-paid employee  : Mugisha Eric (EMP002) - net 571943.18
+   Highest payroll cost   : IT department (gross 926477.27)
+
+   Employees with more than 3 absent days:
+      - EMP004  Habimana Jean  (4 days)
+      - EMP003  Iradukunda Grace  (5 days)
+
+======================================================
