@@ -5,7 +5,7 @@
 #
 # Run it from the MSYS2 UCRT64 terminal (or Git Bash):
 #     bash package.sh
-# Result: folder  dist/PayrollSystem  and  dist/PayrollSystem.zip
+# Result: folder  dist/PayrollSystem  and  dist/20261SEN016_PayrollSystem.zip
 # ---------------------------------------------------------------
 set -e
 MSYS=/d/mysys/ucrt64            # where MSYS2 UCRT64 is installed
@@ -43,5 +43,5 @@ cp README.md "$OUT/README.md"
 cp sample_data/*.dat "$OUT/" 2>/dev/null || true
 
 # 6. Zip it
-(cd dist && powershell -NoProfile -Command "Compress-Archive -Path PayrollSystem -DestinationPath PayrollSystem.zip -Force")
+(cd dist && powershell -NoProfile -Command "Compress-Archive -Path PayrollSystem -DestinationPath 20261SEN016_PayrollSystem.zip -Force")
 echo "Done: $OUT ($(du -sh $OUT | cut -f1))"

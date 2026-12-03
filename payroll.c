@@ -178,6 +178,8 @@ int textToDouble(const char *text, double *value)
 {
     char *end;
     if (text[0] == '\0') return 0;
+    /* only plain numbers: no "nan", "inf" or hex like "0x10" */
+    if (strpbrk(text, "nNiIxX") != NULL) return 0;
     *value = strtod(text, &end);
     return (*end == '\0');
 }
